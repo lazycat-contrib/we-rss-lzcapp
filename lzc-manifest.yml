@@ -8,8 +8,8 @@ application:
       backend: http://we-rss:8001/
 services:
   we-rss:
-    # upstream: ghcr.io/rachelos/we-mp-rss:latest@sha256:125472e8a58a05f02b930ba2b958575ffc87378743d9491383b13390f709215e
-    image: registry.lazycat.cloud/czyt/rachelos/we-mp-rss:fdf5fed7ab618f6a
+    # upstream: ghcr.io/rachelos/we-mp-rss:latest@sha256:188ad10b416de01826135ddc426756012c38487a2384088b07bea3bcf819af09
+    image: registry.lazycat.cloud/czyt/rachelos/we-mp-rss:f57b82a5f76f76cd
     environment:
       - DB=sqlite:///data/db.db
       - USERNAME={{.U.auth_user}}
